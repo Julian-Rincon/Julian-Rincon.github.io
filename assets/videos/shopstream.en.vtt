@@ -1,64 +1,64 @@
 WEBVTT
 
-00:00:00.450 --> 00:00:03.916
-2.5 million events, and 97,228
+00:00.450 --> 00:03.995
+2.5 million events, and 97,228 anomalies
 
-00:00:03.916 --> 00:00:06.751
-anomalies detected automatically.
+00:03.995 --> 00:06.033
+detected automatically.
 
-00:00:07.131 --> 00:00:10.446
+00:06.413 --> 00:09.758
 It's ShopStream, a pipeline I built on AWS.
 
-00:00:11.646 --> 00:00:15.905
-Events arrive in S3, partitioned by date.
+00:10.958 --> 00:14.120
+Events land in S3, partitioned by date.
 
-00:00:16.285 --> 00:00:19.572
-Every new file triggers a Lambda
+00:14.500 --> 00:17.699
+Every new file triggers a Lambda that validates
 
-00:00:19.572 --> 00:00:22.237
-that validates it and quarantines the broken ones.
+00:17.699 --> 00:20.081
+it and quarantines anything broken.
 
-00:00:22.617 --> 00:00:25.962
+00:20.461 --> 00:23.612
 EMR runs PySpark to clean, deduplicate
 
-00:00:25.962 --> 00:00:27.873
+00:23.612 --> 00:25.602
 and compute the metrics.
 
-00:00:28.253 --> 00:00:31.533
+00:25.982 --> 00:28.659
 Glue loads them into a PostgreSQL warehouse.
 
-00:00:31.913 --> 00:00:34.087
+00:29.039 --> 00:31.178
 And a Flask API serves them.
 
-00:00:35.287 --> 00:00:38.402
+00:32.378 --> 00:34.317
 The Glue job checks the schema and
 
-00:00:38.402 --> 00:00:41.365
+00:34.317 --> 00:36.142
 the data quality before writing.
 
-00:00:42.565 --> 00:00:45.719
+00:37.342 --> 00:39.463
 Anomalies start with a z-score of
 
-00:00:45.719 --> 00:00:48.565
+00:39.463 --> 00:41.263
 time on page, per page type.
 
-00:00:48.945 --> 00:00:52.169
-It's cross-checked with the interquartile range,
+00:41.643 --> 00:44.263
+It's crossed with the interquartile range,
 
-00:00:52.169 --> 00:00:54.644
-and it's enough for either one to flag it.
+00:44.263 --> 00:46.570
+and either one flagging it is enough.
 
-00:00:55.844 --> 00:00:59.273
+00:47.770 --> 00:50.128
 Two and a half million events processed.
 
-00:00:59.653 --> 00:01:03.825
-Ninety-seven thousand two hundred anomalies detected.
+00:50.508 --> 00:52.657
+Ninety-seven thousand, two hundred
 
-00:01:04.205 --> 00:01:07.094
-And eighty-six percent test coverage
+00:52.657 --> 00:54.680
+twenty-eight anomalies detected.
 
-00:01:07.094 --> 00:01:08.611
-on the API.
+00:55.060 --> 00:57.812
+And eighty-six percent test coverage on the API.
 
-00:01:09.811 --> 00:01:13.405
+00:59.012 --> 01:02.008
 The code is on my GitHub. I'm Julián Rincón.

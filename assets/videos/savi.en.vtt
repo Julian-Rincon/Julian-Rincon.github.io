@@ -1,70 +1,61 @@
 WEBVTT
 
-00:00:00.450 --> 00:00:03.009
-When can a bank trust
+00:00.450 --> 00:03.113
+When can a bank trust the price a model predicts?
 
-00:00:03.009 --> 00:00:05.491
-the price a model predicts?
+00:03.493 --> 00:07.551
+SAVI decides: approve, review or reject.
 
-00:00:05.871 --> 00:00:08.787
-SAVI decides: approve, review, or reject.
+00:08.751 --> 00:10.600
+The data lands in S3.
 
-00:00:09.987 --> 00:00:12.080
-Data lands in S3.
+00:10.980 --> 00:14.352
+A Lambda validates it and starts an EC2 engine.
 
-00:00:12.460 --> 00:00:16.474
-A Lambda validates it and starts an engine on EC2.
+00:14.732 --> 00:17.067
+Another Lambda sends the decision
 
-00:00:16.854 --> 00:00:19.392
-Another Lambda sends the decision policy
+00:17.067 --> 00:18.835
+policy to SageMaker Spot.
 
-00:00:19.392 --> 00:00:21.455
-to SageMaker Spot.
+00:19.215 --> 00:21.771
+A full run costs less than five cents.
 
-00:00:21.835 --> 00:00:24.464
-A full run costs less
+00:22.971 --> 00:25.623
+You can try it live and ask about a parcel.
 
-00:00:24.464 --> 00:00:26.615
-than five cents of a dollar.
+00:25.623 --> 00:27.351
+The demo answers in Spanish.
 
-00:00:27.815 --> 00:00:30.592
-You can try it live and ask
+00:27.731 --> 00:29.431
+Every figure comes from a query
 
-00:00:30.592 --> 00:00:32.735
-about a parcel in Spanish.
+00:29.431 --> 00:30.747
+on the real county data.
 
-00:00:33.115 --> 00:00:35.689
-Every figure comes from a query to
+00:31.947 --> 00:34.381
+I rebuilt the dataset with two thousand
 
-00:00:35.689 --> 00:00:37.951
-the real county data.
+00:34.381 --> 00:36.316
+nine hundred thirty real sales.
 
-00:00:39.151 --> 00:00:42.685
-I rebuilt the dataset from two thousand nine hundred
-
-00:00:42.685 --> 00:00:44.451
-thirty real sales.
-
-00:00:44.831 --> 00:00:48.706
+00:36.696 --> 00:39.427
 The valuation model reaches an R²
 
-00:00:48.706 --> 00:00:52.027
+00:39.427 --> 00:41.744
 of 0.92 in cross-validation.
 
-00:00:52.407 --> 00:00:55.964
+00:42.124 --> 00:45.002
 And one hundred ninety-seven automated tests.
 
-00:00:57.164 --> 00:01:00.214
-In the final test, no rule significantly
+00:46.201 --> 00:49.646
+In the final test, no rule significantly beats
 
-00:01:00.214 --> 00:01:03.968
-beats value iteration,
+00:49.646 --> 00:52.641
+value iteration, and the report says so.
 
-00:01:03.968 --> 00:01:05.220
-and the report says so.
-
-00:01:06.420 --> 00:01:08.787
+00:53.841 --> 00:56.103
 The demo and the code are on my
 
-00:01:08.787 --> 00:01:10.773
+00:56.103 --> 00:58.001
 GitHub. I'm Julián Rincón.

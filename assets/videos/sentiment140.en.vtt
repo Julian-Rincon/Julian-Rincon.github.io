@@ -1,67 +1,61 @@
 WEBVTT
 
-00:00:00.450 --> 00:00:06.571
+00:00.450 --> 00:05.631
 0.824 macro F1, on 240,000 new tweets.
 
-00:00:06.951 --> 00:00:09.421
-A lab in a team of five,
+00:06.011 --> 00:09.500
+A lab built in a team of 5, with every run logged.
 
-00:00:09.421 --> 00:00:11.653
-with every run logged.
+00:10.700 --> 00:14.131
+First we froze a stratified sample of two hundred
 
-00:00:12.853 --> 00:00:16.343
-First we froze a stratified sample
+00:14.131 --> 00:17.841
+thousand tweets, with seed forty-two and three folds.
 
-00:00:16.343 --> 00:00:19.913
-of two hundred thousand tweets, with seed forty-
+00:18.221 --> 00:20.770
+Every run, its configuration and its
 
-00:00:19.913 --> 00:00:21.658
-two and three folds.
+00:20.770 --> 00:22.964
+author were recorded in MLflow.
 
-00:00:22.038 --> 00:00:24.566
-Every run, its configuration and
+00:23.344 --> 00:26.082
+It was evaluated once on the test set,
 
-00:00:24.566 --> 00:00:26.778
-its author were saved in MLflow.
+00:26.082 --> 00:28.243
+and it is served with FastAPI.
 
-00:00:27.158 --> 00:00:30.920
-Evaluated once on test, and served with FastAPI.
+00:29.443 --> 00:32.289
+TF-IDF with unigrams and bigrams
 
-00:00:32.120 --> 00:00:35.965
-TF-IDF with unigrams and bigrams won,
+00:32.289 --> 00:34.956
+won, with logistic regression.
 
-00:00:35.965 --> 00:00:38.459
-plus logistic regression.
+00:35.336 --> 00:37.483
+Without the bigrams, macro F1
 
-00:00:38.839 --> 00:00:41.413
-Dropping the bigrams,
+00:37.483 --> 00:39.483
+drops by almost two points.
 
-00:00:41.413 --> 00:00:43.344
-macro F1 falls by almost two points.
+00:40.683 --> 00:43.689
+0.824 macro F1 on the test set.
 
-00:00:44.544 --> 00:00:49.125
-0.824 macro F1 on test.
-
-00:00:49.505 --> 00:00:53.769
+00:44.069 --> 00:47.411
 Trained on 1,360,000 tweets.
 
-00:00:54.149 --> 00:00:56.865
+00:47.791 --> 00:50.358
 And we analyzed thirty of its errors,
 
-00:00:56.865 --> 00:00:59.430
+00:50.358 --> 00:52.717
 one by one, to see where it fails.
 
-00:01:00.630 --> 00:01:03.013
-My part: the MLflow server
+00:53.917 --> 00:57.399
+My part: the MLflow server and the model registry.
 
-00:01:03.013 --> 00:01:04.934
-and the model registry.
-
-00:01:05.314 --> 00:01:08.650
+00:57.779 --> 01:00.348
 And the audit notebook that rebuilds
 
-00:01:08.650 --> 00:01:10.715
+01:00.348 --> 01:01.918
 every run from MLflow.
 
-00:01:11.915 --> 00:01:15.513
+01:03.118 --> 01:06.114
 The code is on my GitHub. I'm Julián Rincón.

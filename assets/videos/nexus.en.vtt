@@ -1,61 +1,61 @@
 WEBVTT
 
-00:00:00.450 --> 00:00:04.194
-I break a test, and my assistant fixes it on its own.
+00:00.450 --> 00:03.745
+I break a test, and my assistant fixes it by itself.
 
-00:00:04.574 --> 00:00:07.518
-It's called NEXUS, and I use it every day.
+00:04.125 --> 00:07.825
+It's called NEXUS, and I use it every single day.
 
-00:00:08.718 --> 00:00:12.356
-Every morning at seven forty-five,
+00:09.025 --> 00:12.241
+Every morning at seven forty-five, my agenda
 
-00:00:12.356 --> 00:00:15.691
-my agenda and email, summarized, arrive on Telegram.
+00:12.241 --> 00:15.310
+and my email land on Telegram, summarized.
 
-00:00:16.071 --> 00:00:18.543
-A free model only writes
+00:15.690 --> 00:17.710
+A free model only writes the three
 
-00:00:18.543 --> 00:00:20.856
-the day's three priorities.
+00:17.710 --> 00:19.017
+priorities of the day.
 
-00:00:21.236 --> 00:00:24.754
-It sends from the cloud, even with my PC off.
+00:19.397 --> 00:22.507
+It goes out from the cloud, even when my PC is off.
 
-00:00:25.954 --> 00:00:29.666
-This is the real notification I get on my desktop.
+00:23.707 --> 00:26.949
+This is the real notification that reaches my desktop.
 
-00:00:30.866 --> 00:00:33.297
-It watches all my repositories.
+00:28.149 --> 00:30.260
+It watches all of my repositories.
 
-00:00:33.677 --> 00:00:37.185
+00:30.640 --> 00:33.152
 When a commit breaks the tests, an agent
 
-00:00:37.185 --> 00:00:39.835
+00:33.152 --> 00:35.224
 fixes it in an isolated worktree.
 
-00:00:40.215 --> 00:00:42.929
-It's reviewed and the tests run again
+00:35.604 --> 00:37.652
+It gets reviewed and the tests run
 
-00:00:42.929 --> 00:00:45.334
-before anything gets merged.
+00:37.652 --> 00:39.580
+again before anything is merged.
 
-00:00:46.534 --> 00:00:50.317
-Version one was a monolith of forty-seven
+00:40.780 --> 00:44.393
+Version one was a forty-seven thousand line monolith.
 
-00:00:50.317 --> 00:00:53.646
-thousand lines. Version two has thirty-three thousand.
+00:44.393 --> 00:46.983
+Version two has thirty-three thousand.
 
-00:00:54.026 --> 00:00:56.900
-And three thousand twelve automated tests.
+00:47.363 --> 00:50.392
+And three thousand and twelve automated tests.
 
-00:00:57.280 --> 00:01:00.132
-And a watchdog on a free machine
+00:50.772 --> 00:52.998
+And a watcher on a free machine keeps
 
-00:01:00.132 --> 00:01:02.599
-keeps it alive with my PC off.
+00:52.998 --> 00:54.682
+it alive while my PC is off.
 
-00:01:03.799 --> 00:01:06.354
+00:55.882 --> 00:58.018
 The design and the evidence are on
 
-00:01:06.354 --> 00:01:08.599
+00:58.018 --> 00:59.840
 my GitHub. I'm Julián Rincón.
