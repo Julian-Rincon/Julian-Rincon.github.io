@@ -4,19 +4,19 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Julian Rincón — CS & AI Portfolio</title>
-  <meta name="description" content="Julian Rincón — final-semester CS &amp; AI student in Bogotá building ML systems, data pipelines on AWS and AI agent tooling. Open to ML / Data Engineering internships (Jan – Jun 2027)."/>
+  <meta name="description" content="Julian Rincón — final-semester CS &amp; AI student in Bogotá building ML systems, data pipelines on AWS and AI agent tooling. Open to collaborations and projects in AI agents, data pipelines and ML."/>
   <meta name="author" content="Julian Rincón"/>
   <link rel="canonical" href="https://julian-rincon.github.io/"/>
   <meta property="og:type" content="profile"/>
   <meta property="og:site_name" content="Julian Rincón · Portfolio"/>
   <meta property="og:title" content="Julian Rincón — Machine Learning &amp; Data Engineering"/>
-  <meta property="og:description" content="Final-term CS &amp; AI student in Bogotá, open to ML / Data Engineering internships (Jan – Jun 2027). Measured projects: SAVI (R² 0.921, RL + RAG agent on AWS), a 2.5M-event AWS pipeline and a personal AI assistant with 1,667 tests."/>
+  <meta property="og:description" content="Final-term CS &amp; AI student in Bogotá building AI agents, data pipelines and measured ML. Open to collaborations. Projects: SAVI (R² 0.921, RL + RAG agent on AWS), a 2.5M-event AWS pipeline and a personal AI assistant with 3,000+ tests."/>
   <meta property="og:image" content="https://julian-rincon.github.io/assets/og-card.jpg"/>
   <meta property="og:image:secure_url" content="https://julian-rincon.github.io/assets/og-card.jpg"/>
   <meta property="og:image:type" content="image/jpeg"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
-  <meta property="og:image:alt" content="Julian Rincón — Machine Learning &amp; Data Engineering. Open to internships Jan – Jun 2027."/>
+  <meta property="og:image:alt" content="Julian Rincón — Machine Learning &amp; Data Engineering. Open to collaborations."/>
   <meta property="og:url" content="https://julian-rincon.github.io/"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:locale:alternate" content="es_CO"/>
@@ -24,9 +24,10 @@
   <meta property="profile:last_name" content="Rincón"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Julian Rincón — Machine Learning &amp; Data Engineering"/>
-  <meta name="twitter:description" content="Open to ML / Data Engineering internships (Jan – Jun 2027). Measured projects on AWS, ML and AI agents."/>
+  <meta name="twitter:description" content="Final-term CS &amp; AI student building AI agents, data pipelines and measured ML. Open to collaborations."/>
   <meta name="twitter:image" content="https://julian-rincon.github.io/assets/og-card.jpg"/>
   <meta name="twitter:image:alt" content="Julian Rincón — Machine Learning &amp; Data Engineering portfolio card."/>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Julian Rincón","url":"https://julian-rincon.github.io/","jobTitle":"Computer Science & AI student","alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Sergio Arboleda"},"address":{"@type":"PostalAddress","addressLocality":"Bogotá","addressCountry":"CO"},"knowsAbout":["AI agents","Machine learning","Data engineering","AWS"],"sameAs":["https://github.com/Julian-Rincon","https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/"]}</script>
   <meta name="theme-color" content="#0f1e35"/>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231B4F8A'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' text-anchor='middle' fill='white'>J</text></svg>"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -106,15 +107,17 @@
       background: radial-gradient(circle, rgba(27,79,138,.07) 0%, transparent 70%);
       border-radius: 50%;
     }
+    .skip-link { position:absolute; left:.75rem; top:-4rem; z-index:1000; background:var(--navy); color:#fff; padding:.6rem 1rem; border-radius:6px; font-weight:600; text-decoration:none; }
+    .skip-link:focus { top:.75rem; }
     .hero-text { position: relative; z-index: 1; }
     .hero-eyebrow {
       display: inline-flex; align-items: center; gap: .5rem;
       font-family: 'DM Mono', monospace; font-size: .75rem; font-weight: 500;
-      color: var(--accent); letter-spacing: .12em; text-transform: uppercase;
-      background: rgba(59,158,232,.1); border: 1px solid rgba(59,158,232,.25);
+      color: var(--blue); letter-spacing: .04em;
+      background: rgba(27,79,138,.07); border: 1px solid rgba(27,79,138,.22);
       padding: .35rem .85rem; border-radius: 100px; margin-bottom: 1.5rem;
     }
-    .hero-eyebrow::before { content: '●'; font-size: .5rem; animation: blink 1.5s infinite; }
+    .hero-eyebrow::before { content: '●'; font-size: .5rem; }
     @keyframes blink { 0%,100%{opacity:1} 50%{opacity:.2} }
     .hero h1 {
       font-family: 'DM Serif Display', serif;
@@ -402,7 +405,7 @@
     footer {
       background: var(--navy); border-top: 1px solid rgba(255,255,255,.07);
       text-align: center; padding: 1.5rem;
-      font-size: .78rem; color: rgba(255,255,255,.3);
+      font-size: .78rem; color: rgba(255,255,255,.72);
       font-family: 'DM Mono', monospace;
     }
 
@@ -638,6 +641,7 @@
   </style>
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 
 <!-- NAV -->
 <nav>
@@ -667,13 +671,14 @@
   </ul>
 </div>
 
+<main id="main">
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-text fade-up">
-    <div class="hero-eyebrow">Open to internships, January – June 2027</div>
+    <div class="hero-eyebrow">Final-semester CS &amp; AI student · open to collaborations</div>
     <h1>Demos impress once. I build systems that keep running.</h1>
     <p class="hero-sub">
-      CS &amp; AI student at Universidad Sergio Arboleda, Bogotá. I clean and rebuild data, train models I test once on data they have never seen, and build the pipelines and tools around them.
+      CS &amp; AI student at Universidad Sergio Arboleda, Bogotá. I build AI agents and data pipelines, and train models I test once on data they have never seen. Every number here is checked against its repository.
     </p>
     <div class="live-signal" id="liveSignal">
       <span class="dot"></span> <span id="liveSignalText">checking GitHub activity…</span>
@@ -688,15 +693,15 @@
     </div>
     <div class="hero-ctas">
       <a href="#projects" class="btn-primary">View Projects</a>
-      <a href="https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/" target="_blank" class="btn-outline">LinkedIn</a>
+      <a href="https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/" target="_blank" rel="noopener" class="btn-outline">LinkedIn</a>
       <div class="cv-dropdown" style="position:relative;display:inline-block;">
         <button class="btn-outline cv-toggle" type="button" aria-haspopup="true" aria-expanded="false" style="cursor:pointer;display:flex;align-items:center;gap:.4rem;">
           <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
           Download CV ▾
         </button>
         <div class="cv-menu" style="display:none;position:absolute;top:110%;left:0;background:#fff;border:1.5px solid var(--border);border-radius:8px;min-width:180px;box-shadow:0 8px 24px rgba(15,30,53,.12);z-index:200;">
-          <a href="CV_Julian_Rincon_EN.pdf" target="_blank" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;border-bottom:1px solid var(--border);">English (EN)</a>
-          <a href="CV_Julian_Rincon.pdf" target="_blank" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;">Español (ES)</a>
+          <a href="CV_Julian_Rincon_EN.pdf" target="_blank" rel="noopener" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;border-bottom:1px solid var(--border);">English (EN)</a>
+          <a href="CV_Julian_Rincon.pdf" target="_blank" rel="noopener" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;">Español (ES)</a>
         </div>
       </div>
     </div>
@@ -712,9 +717,9 @@
       <li><a href="#p-sentiment"><span class="ledger-state done">finished</span><span class="ledger-name">sentiment140</span><span class="ledger-what">Tweet classifier, single test run</span><span class="ledger-proof">macro-F1 0.824</span></a></li>
       <li><a href="#p-savi"><span class="ledger-state on">live</span><span class="ledger-name">savi-agent</span><span class="ledger-what">Answers grounded in its tools</span><span class="ledger-proof">10/10 grounded</span></a></li>
       <li><a href="#p-shopstream"><span class="ledger-state done">finished</span><span class="ledger-name">shopstream</span><span class="ledger-what">AWS data pipeline, validated at ingest</span><span class="ledger-proof">2.5M events</span></a></li>
-      <li><a href="#p-nexus"><span class="ledger-state on">active</span><span class="ledger-name">nexus</span><span class="ledger-what">Personal AI assistant, daily since 2025</span><span class="ledger-proof">1,667 tests</span></a></li>
+      <li><a href="#p-nexus"><span class="ledger-state on">active</span><span class="ledger-name">nexus</span><span class="ledger-what">Personal AI assistant, daily since 2025</span><span class="ledger-proof">3,000+ tests</span></a></li>
     </ol>
-    <p class="ledger-foot">Figures from each repository, checked November 2026. <a href="#measure">How I measure</a></p>
+    <p class="ledger-foot">Figures from each repository, checked December 2026. <a href="#measure">How I measure</a></p>
   </div>
 </section>
 
@@ -725,13 +730,13 @@
       <p class="section-label">About me</p>
       <h2 class="section-title">Machine learning, data pipelines, and the Linux box they run on.</h2>
       <p style="font-size:.95rem;color:#4A6080;line-height:1.75;margin-bottom:1.5rem;">
-        I'm a 9th-semester (final term) Computer Science &amp; Artificial Intelligence student at Universidad Sergio Arboleda, I work on data science and machine learning: getting the data right, choosing a fair baseline, and reporting results I can defend. My projects run on real infrastructure, from AWS EMR, Lambda and RDS to the Linux machine I use every day.
+        I'm a 9th-semester (final term) Computer Science &amp; Artificial Intelligence student at Universidad Sergio Arboleda. I build AI agents, data pipelines and measured machine learning: getting the data right, choosing a fair baseline, and reporting results I can defend. My projects run on real infrastructure, from AWS EMR, Lambda and RDS to the Linux machine I use every day.
       </p>
       <p style="font-size:.95rem;color:#4A6080;line-height:1.75;margin-bottom:1.5rem;">
         On the ML side, I took <strong>SAVI</strong>, a team reinforcement-learning project from our Machine Learning course, and rebuilt it on my own as a cloud-native agent: I audited the original, found its headline R²=0.96 came from padded data, rebuilt the dataset from real public sources, and shipped an event-driven AWS pipeline (S3, Lambda, EC2, SageMaker) with a RAG agent on a public URL, reporting results honestly, including where RL doesn't beat the baseline. On the data side, <strong>ShopStream</strong> pushes 2.5M events through Lambda validation, EMR/PySpark, Glue ETL and a warehouse on RDS. And I build the agent tooling I use every day: <strong>Phantom</strong>, a local workspace where Claude Code, OpenCode and Hermes share one timeline and delegate to each other, built in Rust and TypeScript on a fork of the open-source Codeg, and <strong>NEXUS</strong>, my personal assistant layered on top of it.
       </p>
       <p style="font-size:.95rem;color:#4A6080;line-height:1.75;">
-        Beyond software, I care about showing up on bigger stages than the ones I started on. At 17 I represented my school from Ecuador at an international competition in Barcelona, and years later that same instinct, to compete and build somewhere bigger than my own classroom, is what's pointing me toward an internship now and an MSc in Germany after. More on that (and on USABOT) in <a href="#leadership" style="color:var(--blue);font-weight:600;text-decoration:none;">Leadership &amp; Impact</a> below.
+        Beyond software, I care about showing up on bigger stages than the ones I started on. At 17 I represented my school from Ecuador at an international competition in Barcelona, and years later that same instinct, to compete and build somewhere bigger than my own classroom, is what's pointing me toward real engineering work now and an MSc in Germany after. More on that (and on USABOT) in <a href="#leadership" style="color:var(--blue);font-weight:600;text-decoration:none;">Leadership &amp; Impact</a> below.
       </p>
       <div class="about-stats">
         <div class="stat-box">
@@ -824,7 +829,7 @@
     <div class="projects-flagship">
 
       <div id="p-savi" class="project-card flagship fade-up">
-        <video class="project-cover" controls preload="metadata" playsinline poster="assets/videos/savi.jpg" aria-label="SAVI: project video with subtitles" width="1280" height="720"><source src="assets/videos/savi.mp4" type="video/mp4"/></video>
+        <video class="project-cover" controls preload="none" playsinline poster="assets/videos/savi_poster.jpg" aria-label="SAVI: project video with subtitles" width="1280" height="720"><source src="assets/videos/savi.mp4" type="video/mp4"/></video>
         <div class="project-top">
           <span class="project-status status-done">Finished</span>
         </div>
@@ -884,7 +889,7 @@
       </div>
 
       <div id="p-sentiment" class="project-card flagship fade-up">
-        <video class="project-cover" controls preload="metadata" playsinline poster="assets/videos/sentiment140.jpg" aria-label="Sentiment140 Lab: project video with subtitles" width="1280" height="720"><source src="assets/videos/sentiment140.mp4" type="video/mp4"/></video>
+        <video class="project-cover" controls preload="none" playsinline poster="assets/videos/sentiment140_poster.jpg" aria-label="Sentiment140 Lab: project video with subtitles" width="1280" height="720"><source src="assets/videos/sentiment140.mp4" type="video/mp4"/></video>
         <div class="project-top">
           <span class="project-status status-done">Finished</span>
         </div>
@@ -946,7 +951,7 @@
       </div>
 
       <div id="p-shopstream" class="project-card flagship fade-up">
-        <video class="project-cover" controls preload="metadata" playsinline poster="assets/videos/shopstream.jpg" aria-label="ShopStream: project video with subtitles" width="1280" height="720"><source src="assets/videos/shopstream.mp4" type="video/mp4"/></video>
+        <video class="project-cover" controls preload="none" playsinline poster="assets/videos/shopstream_poster.jpg" aria-label="ShopStream: project video with subtitles" width="1280" height="720"><source src="assets/videos/shopstream.mp4" type="video/mp4"/></video>
         <div class="project-top">
           <span class="project-status status-done">Finished</span>
         </div>
@@ -974,12 +979,12 @@
     <div class="projects-grid projects-more" id="moreProjects" hidden>
 
       <div id="p-nexus" class="project-card fade-up">
-        <video class="project-cover" controls preload="metadata" playsinline poster="assets/videos/nexus.jpg" aria-label="NEXUS: project video with subtitles" width="1280" height="720"><source src="assets/videos/nexus.mp4" type="video/mp4"/></video>
+        <video class="project-cover" controls preload="none" playsinline poster="assets/videos/nexus_poster.jpg" aria-label="NEXUS: project video with subtitles" width="1280" height="720"><source src="assets/videos/nexus.mp4" type="video/mp4"/></video>
         <div class="project-top">
           <span class="project-status status-active">Active</span>
         </div>
         <h3 class="project-name">NEXUS v2 — Personal AI Assistant</h3>
-        <p class="project-desc">My personal assistant, rebuilt in October 2026 as a small layer on top of Phantom: a guaranteed daily briefing (calendar, inbox headers, tasks, services) to Telegram and the desktop, an agenda that turns emails into Google Calendar events, FORGE, a natural-language gym and nutrition log over Telegram with deterministic load progression and stall alerts, push-to-talk voice with its own local voice, one memory shared by Claude Code, OpenCode and Hermes over MCP, and a copilot that fixes failing tests in an isolated git worktree and merges only after Claude reviews the diff. v1 (2025 – 2026) was a 47,000-line monolith that was never reliable enough to depend on; v2 keeps the goals in ~15,000 lines with 1,667 tests and no root access. Source private; the public repo documents it with real screenshots.</p>
+        <p class="project-desc">My personal assistant, rebuilt in October 2026 as a small layer on top of Phantom: a guaranteed daily briefing (calendar, inbox headers, tasks, services) to Telegram and the desktop, an agenda that turns emails into Google Calendar events, FORGE, a natural-language gym and nutrition log over Telegram with deterministic load progression and stall alerts, push-to-talk voice with its own local voice, one memory shared by Claude Code, OpenCode and Hermes over MCP, and a copilot that fixes failing tests in an isolated git worktree and merges only after Claude reviews the diff. v1 (2025 – 2026) was a 47,000-line monolith that was never reliable enough to depend on; v2 keeps the goals in about 34,000 lines of Python with 3,012 tests and no root access. Source private; the public repo documents it with real screenshots.</p>
         <div class="project-tag" style="margin-bottom:.75rem;display:inline-block;font-family:'DM Mono',monospace;font-size:.72rem;color:var(--gold);background:rgba(200,150,62,.08);border:1px solid rgba(200,150,62,.2);padding:.25rem .6rem;border-radius:5px;">1,667 tests · no root · cloud watchdog</div>
         <div class="project-tags">
           <span class="project-tag">Python</span>
@@ -992,7 +997,7 @@
       </div>
 
       <div id="p-victor" class="project-card fade-up">
-        <video class="project-cover" controls preload="metadata" playsinline poster="assets/videos/victor.jpg" aria-label="Victor: project video with subtitles" width="1280" height="720"><source src="assets/videos/victor.mp4" type="video/mp4"/></video>
+        <video class="project-cover" controls preload="none" playsinline poster="assets/videos/victor_poster.jpg" aria-label="Victor: project video with subtitles" width="1280" height="720"><source src="assets/videos/victor.mp4" type="video/mp4"/></video>
         <div class="project-top">
           <span class="project-status status-active">Active</span>
         </div>
@@ -1098,7 +1103,7 @@
           <span class="project-tag">Telegram Bot API</span>
           <span class="project-tag">GitHub Actions</span>
         </div>
-        <a href="https://reushi-go.vercel.app" target="_blank" class="project-link">View live app →</a>
+        <a href="https://reushi-go.vercel.app" target="_blank" rel="noopener" class="project-link">View live app →</a>
       </div>
 
       
@@ -1132,7 +1137,7 @@
     </div>
     <div class="measure-item">
       <h3>Keep it running</h3>
-      <p>Tests and CI on every project that ships: 1,667 tests in NEXUS, 219 in Victor, 197 in SAVI, 86% coverage in ShopStream.</p>
+      <p>Tests and CI on every project that ships: 3,012 tests in NEXUS, 219 in Victor, 197 in SAVI, 86% coverage in ShopStream.</p>
     </div>
   </div>
 </section>
@@ -1175,7 +1180,7 @@
           <span>User interviews</span>
           <span>Cross-cultural collaboration</span>
         </div>
-        <a href="https://sites.google.com/view/warmitics" target="_blank" class="project-link" style="color:var(--accent);margin-top:.75rem;">View project →</a>
+        <a href="https://sites.google.com/view/warmitics" target="_blank" rel="noopener" class="project-link" style="color:var(--accent);margin-top:.75rem;">View project →</a>
       </div>
 
     </div>
@@ -1205,7 +1210,7 @@
         <div>
           <h3 class="exp-title">Personal AI System — Independent Project</h3>
           <p class="exp-org">NEXUS · Self-directed, closed-source · v2 since Oct 2026</p>
-          <p class="exp-desc">Built v1 (2025 – 2026) as a large standalone system: multi-provider LLM routing, dozens of self-discovered skills, a hybrid GCP/local deployment and an MCP server. It was never reliable enough to depend on, so in October 2026 I rebuilt it as v2, a ~15,000-line layer on Phantom with 1,667 tests: daily briefing, email-to-calendar agenda, gym log, push-to-talk voice, memory shared across agents, a test-fixing copilot with review gates, and a cloud watchdog, all without root access. v2 applies what v1 taught me.</p>
+          <p class="exp-desc">Built v1 (2025 – 2026) as a large standalone system: multi-provider LLM routing, dozens of self-discovered skills, a hybrid GCP/local deployment and an MCP server. It was never reliable enough to depend on, so in October 2026 I rebuilt it as v2, a layer on Phantom of about 34,000 lines of Python with 3,012 tests: daily briefing, email-to-calendar agenda, gym log, push-to-talk voice, memory shared across agents, a test-fixing copilot with review gates, and a cloud watchdog, all without root access. v2 applies what v1 taught me.</p>
         </div>
       </div>
 
@@ -1232,7 +1237,7 @@
         <div>
           <h3 class="exp-title">AWS Academy Graduate — Data Engineering</h3>
           <p class="exp-org">Amazon Web Services Academy · 40 hours · May 2026</p>
-          <p class="exp-desc">Completed the AWS Academy Data Engineering program covering data ingestion, transformation, storage, and analytics on AWS, including S3, Glue, Athena, EMR, and Redshift. Verified badge on Credly: <a href="https://www.credly.com/go/UGp1CUEB" target="_blank" style="color:var(--blue);font-weight:600;">credly.com/go/UGp1CUEB</a></p>
+          <p class="exp-desc">Completed the AWS Academy Data Engineering program covering data ingestion, transformation, storage, and analytics on AWS, including S3, Glue, Athena, EMR, and Redshift. Verified badge on Credly: <a href="https://www.credly.com/go/UGp1CUEB" target="_blank" rel="noopener" style="color:var(--blue);font-weight:600;">credly.com/go/UGp1CUEB</a></p>
         </div>
       </div>
 
@@ -1260,7 +1265,7 @@
           <h3 class="exp-title">1st Place — Wisibilízalas International Competition</h3>
           <p class="exp-org">Pompeu Fabra University · Barcelona, Spain · Shakespeare School, Ecuador · Senior Category</p>
           <p class="exp-desc">Won first place in an international competition fighting gender stereotypes in technology, organized by Pompeu Fabra University. Represented Shakespeare School (Quito, Ecuador) in the Senior category at age 17, competing against teams from Latin America and Europe. The project consisted of a website highlighting the careers of women in technology and ICT.</p>
-          <a href="https://sites.google.com/view/warmitics" target="_blank" class="project-link" style="margin-top:.75rem;">View winning project: WarmiTics →</a>
+          <a href="https://sites.google.com/view/warmitics" target="_blank" rel="noopener" class="project-link" style="margin-top:.75rem;">View winning project: WarmiTics →</a>
         </div>
       </div>
 
@@ -1271,9 +1276,9 @@
 <!-- CONTACT -->
 <section id="contact">
   <p class="section-label fade-up">Get in touch</p>
-  <h2 class="section-title fade-up">Open to opportunities.</h2>
+  <h2 class="section-title fade-up">Have something real to build?</h2>
   <p class="section-desc fade-up">
-    Looking for internships, freelance projects, or collaborations in AI, Data Science, and Software Development. Let's build something real.
+    Open to collaborations and projects in AI agents, data pipelines and applied ML. Write to me and tell me what it needs to do.
   </p>
   <div class="contact-links fade-up">
     <a href="mailto:julianer2002@gmail.com" class="contact-link primary">
@@ -1286,21 +1291,22 @@
         Download CV ▾
       </button>
       <div class="cv-menu" style="display:none;position:absolute;top:110%;left:0;background:#fff;border:1.5px solid var(--border);border-radius:8px;min-width:180px;box-shadow:0 8px 24px rgba(15,30,53,.12);z-index:200;">
-        <a href="CV_Julian_Rincon_EN.pdf" target="_blank" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;border-bottom:1px solid var(--border);">English (EN)</a>
-        <a href="CV_Julian_Rincon.pdf" target="_blank" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;">Español (ES)</a>
+        <a href="CV_Julian_Rincon_EN.pdf" target="_blank" rel="noopener" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;border-bottom:1px solid var(--border);">English (EN)</a>
+        <a href="CV_Julian_Rincon.pdf" target="_blank" rel="noopener" style="display:block;padding:.75rem 1.25rem;font-size:.85rem;font-weight:600;color:var(--blue);text-decoration:none;">Español (ES)</a>
       </div>
     </div>
-    <a href="https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/" target="_blank" class="contact-link secondary">
+    <a href="https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/" target="_blank" rel="noopener" class="contact-link secondary">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
       LinkedIn
     </a>
-    <a href="https://github.com/Julian-Rincon" target="_blank" class="contact-link secondary">
+    <a href="https://github.com/Julian-Rincon" target="_blank" rel="noopener" class="contact-link secondary">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
       GitHub
     </a>
   </div>
 </section>
 
+</main>
 <footer>
   built by Julian Rincón · Colombia · 2026
 </footer>
@@ -1317,7 +1323,7 @@
   </div>
 </div>
 
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
+<script>
   // ── CV dropdown (accessible: click, keyboard, escape, outside-click) ──
   document.querySelectorAll('.cv-toggle').forEach(function (btn) {
     btn.addEventListener('click', function () {
