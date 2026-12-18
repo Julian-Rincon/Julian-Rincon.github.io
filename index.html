@@ -4,19 +4,19 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Julian Rincón — CS & AI Portfolio</title>
-  <meta name="description" content="Julian Rincón — final-semester CS &amp; AI student in Bogotá building ML systems, data pipelines on AWS and AI agent tooling. Open to collaborations and projects in AI agents, data pipelines and ML."/>
+  <meta name="description" content="Julian Rincón — Process and AI Intern at Bexa LATAM and final-semester CS &amp; AI student in Bogotá building ML systems, data pipelines on AWS and AI agent tooling."/>
   <meta name="author" content="Julian Rincón"/>
   <link rel="canonical" href="https://julian-rincon.github.io/"/>
   <meta property="og:type" content="profile"/>
   <meta property="og:site_name" content="Julian Rincón · Portfolio"/>
   <meta property="og:title" content="Julian Rincón — Machine Learning &amp; Data Engineering"/>
-  <meta property="og:description" content="Final-term CS &amp; AI student in Bogotá building AI agents, data pipelines and measured ML. Open to collaborations. Projects: SAVI (R² 0.921, RL + RAG agent on AWS), a 2.5M-event AWS pipeline and a personal AI assistant with 3,000+ tests."/>
+  <meta property="og:description" content="Process and AI Intern at Bexa LATAM and final-term CS &amp; AI student in Bogotá building AI agents, data pipelines and measured ML. Projects: SAVI (R² 0.921, RL + RAG agent on AWS), a 2.5M-event AWS pipeline and a personal AI assistant with 2,977 tests."/>
   <meta property="og:image" content="https://julian-rincon.github.io/assets/og-card.jpg"/>
   <meta property="og:image:secure_url" content="https://julian-rincon.github.io/assets/og-card.jpg"/>
   <meta property="og:image:type" content="image/jpeg"/>
   <meta property="og:image:width" content="1200"/>
   <meta property="og:image:height" content="630"/>
-  <meta property="og:image:alt" content="Julian Rincón — Machine Learning &amp; Data Engineering. Open to collaborations."/>
+  <meta property="og:image:alt" content="Julian Rincón — Machine Learning &amp; Data Engineering. Process and AI Intern at Bexa LATAM."/>
   <meta property="og:url" content="https://julian-rincon.github.io/"/>
   <meta property="og:locale" content="en_US"/>
   <meta property="og:locale:alternate" content="es_CO"/>
@@ -24,10 +24,10 @@
   <meta property="profile:last_name" content="Rincón"/>
   <meta name="twitter:card" content="summary_large_image"/>
   <meta name="twitter:title" content="Julian Rincón — Machine Learning &amp; Data Engineering"/>
-  <meta name="twitter:description" content="Final-term CS &amp; AI student building AI agents, data pipelines and measured ML. Open to collaborations."/>
+  <meta name="twitter:description" content="Process and AI Intern at Bexa LATAM and final-term CS &amp; AI student building AI agents, data pipelines and measured ML."/>
   <meta name="twitter:image" content="https://julian-rincon.github.io/assets/og-card.jpg"/>
   <meta name="twitter:image:alt" content="Julian Rincón — Machine Learning &amp; Data Engineering portfolio card."/>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Julian Rincón","url":"https://julian-rincon.github.io/","jobTitle":"Computer Science & AI student","alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Sergio Arboleda"},"address":{"@type":"PostalAddress","addressLocality":"Bogotá","addressCountry":"CO"},"knowsAbout":["AI agents","Machine learning","Data engineering","AWS"],"sameAs":["https://github.com/Julian-Rincon","https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/"]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Julian Rincón","url":"https://julian-rincon.github.io/","jobTitle":"Process and AI Intern","worksFor":{"@type":"Organization","name":"Bexa LATAM"},"alumniOf":{"@type":"CollegeOrUniversity","name":"Universidad Sergio Arboleda"},"address":{"@type":"PostalAddress","addressLocality":"Bogotá","addressCountry":"CO"},"knowsAbout":["AI agents","Machine learning","Data engineering","AWS"],"sameAs":["https://github.com/Julian-Rincon","https://www.linkedin.com/in/julian-esteban-rinc%C3%B3n-rodriguez-1a05501b7/"]}</script>
   <meta name="theme-color" content="#0f1e35"/>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%231B4F8A'/><text x='16' y='23' font-family='Georgia,serif' font-size='20' font-weight='bold' text-anchor='middle' fill='white'>J</text></svg>"/>
   <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -447,6 +447,9 @@
       transition: border-color .15s, color .15s;
     }
     .kbd-hint:hover { border-color: var(--accent); color: var(--blue); }
+    @media (hover: none), (max-width: 760px) {
+      .kbd-hint { display: none; }
+    }
     .kbd-hint kbd {
       font-family: inherit; font-size: .68rem; background: #fff;
       border: 1px solid var(--border); border-radius: 3px; padding: 0 .3rem;
@@ -563,7 +566,6 @@
     .hero-eyebrow { text-transform: none; letter-spacing: .02em; font-family: 'DM Sans', sans-serif; font-size: .82rem; }
     .ledger { padding: 1.75rem 1.75rem 1.25rem; }
     .ledger-head { display: flex; align-items: baseline; gap: .6rem; padding-bottom: 1rem; border-bottom: 1px solid var(--border); }
-    .ledger-prompt { font-family: 'DM Mono', monospace; color: var(--gold); font-weight: 500; }
     .ledger-title { font-family: 'DM Serif Display', serif; font-weight: 400; font-size: 1.35rem; color: var(--navy); }
     .ledger-rows { list-style: none; margin: .5rem 0 0; padding: 0; }
     .ledger-rows li + li { border-top: 1px dashed var(--border); }
@@ -636,7 +638,6 @@
       #contact { padding: 4rem 1.5rem; }
       .projects-flagship { grid-template-columns: 1fr; }
       .leadership-grid { grid-template-columns: 1fr; }
-      .kbd-hint span.kbd-hint-label { display: none; }
     }
   </style>
 </head>
@@ -675,13 +676,13 @@
 <!-- HERO -->
 <section class="hero" id="home">
   <div class="hero-text fade-up">
-    <div class="hero-eyebrow">Final-semester CS &amp; AI student · open to collaborations</div>
+    <div class="hero-eyebrow">Process and AI Intern at Bexa LATAM · Final-semester CS &amp; AI student</div>
     <h1>Demos impress once. I build systems that keep running.</h1>
     <p class="hero-sub">
       CS &amp; AI student at Universidad Sergio Arboleda, Bogotá. I build AI agents and data pipelines, and train models I test once on data they have never seen. Every number here is checked against its repository.
     </p>
-    <div class="live-signal" id="liveSignal">
-      <span class="dot"></span> <span id="liveSignalText">checking GitHub activity…</span>
+    <div class="live-signal" id="liveSignal" hidden aria-live="polite">
+      <span class="dot"></span> <span id="liveSignalText"></span>
     </div>
     <div class="hero-chips">
       <span class="chip">Python</span>
@@ -709,7 +710,6 @@
 
   <div class="hero-card ledger" aria-labelledby="ledgerTitle">
     <div class="ledger-head">
-      <span class="ledger-prompt" aria-hidden="true">$</span>
       <h2 id="ledgerTitle" class="ledger-title">What I built, and how it measured</h2>
     </div>
     <ol class="ledger-rows">
@@ -717,7 +717,7 @@
       <li><a href="#p-sentiment"><span class="ledger-state done">finished</span><span class="ledger-name">sentiment140</span><span class="ledger-what">Tweet classifier, single test run</span><span class="ledger-proof">macro-F1 0.824</span></a></li>
       <li><a href="#p-savi"><span class="ledger-state on">live</span><span class="ledger-name">savi-agent</span><span class="ledger-what">Answers grounded in its tools</span><span class="ledger-proof">10/10 grounded</span></a></li>
       <li><a href="#p-shopstream"><span class="ledger-state done">finished</span><span class="ledger-name">shopstream</span><span class="ledger-what">AWS data pipeline, validated at ingest</span><span class="ledger-proof">2.5M events</span></a></li>
-      <li><a href="#p-nexus"><span class="ledger-state on">active</span><span class="ledger-name">nexus</span><span class="ledger-what">Personal AI assistant, daily since 2025</span><span class="ledger-proof">3,000+ tests</span></a></li>
+      <li><a href="#p-nexus"><span class="ledger-state on">active</span><span class="ledger-name">nexus</span><span class="ledger-what">Personal AI assistant, daily since 2025</span><span class="ledger-proof">2,977 tests</span></a></li>
     </ol>
     <p class="ledger-foot">Figures from each repository, checked December 2026. <a href="#measure">How I measure</a></p>
   </div>
@@ -984,8 +984,8 @@
           <span class="project-status status-active">Active</span>
         </div>
         <h3 class="project-name">NEXUS v2 — Personal AI Assistant</h3>
-        <p class="project-desc">My personal assistant, rebuilt in October 2026 as a small layer on top of Phantom: a guaranteed daily briefing (calendar, inbox headers, tasks, services) to Telegram and the desktop, an agenda that turns emails into Google Calendar events, FORGE, a natural-language gym and nutrition log over Telegram with deterministic load progression and stall alerts, push-to-talk voice with its own local voice, one memory shared by Claude Code, OpenCode and Hermes over MCP, and a copilot that fixes failing tests in an isolated git worktree and merges only after Claude reviews the diff. v1 (2025 – 2026) was a 47,000-line monolith that was never reliable enough to depend on; v2 keeps the goals in about 33,000 lines of Python with 2,977 tests and no root access. Source private; the public repo documents it with real screenshots.</p>
-        <div class="project-tag" style="margin-bottom:.75rem;display:inline-block;font-family:'DM Mono',monospace;font-size:.72rem;color:var(--gold);background:rgba(200,150,62,.08);border:1px solid rgba(200,150,62,.2);padding:.25rem .6rem;border-radius:5px;">1,667 tests · no root · cloud watchdog</div>
+        <p class="project-desc">My personal assistant, rebuilt in October 2026 as a small layer on top of Phantom: a guaranteed daily briefing (calendar, inbox headers, tasks, services) to Telegram and the desktop, an agenda that turns emails into Google Calendar events, FORGE, a natural-language gym and nutrition log over Telegram with deterministic load progression and stall alerts, push-to-talk voice with its own local voice, one memory shared by Claude Code, OpenCode and Hermes over MCP, and a copilot that fixes failing tests in an isolated git worktree and merges only after Claude reviews the diff. v1 (2025 – 2026) was a monolith that was never reliable enough to depend on; v2 keeps the goals in about 33,000 lines of Python with 2,977 tests and no root access. Source private; the public repo documents it with real screenshots.</p>
+        <div class="project-tag" style="margin-bottom:.75rem;display:inline-block;font-family:'DM Mono',monospace;font-size:.72rem;color:var(--gold);background:rgba(200,150,62,.08);border:1px solid rgba(200,150,62,.2);padding:.25rem .6rem;border-radius:5px;">2,977 tests · no root · cloud watchdog</div>
         <div class="project-tags">
           <span class="project-tag">Python</span>
           <span class="project-tag">MCP</span>
@@ -993,7 +993,7 @@
           <span class="project-tag">systemd</span>
           <span class="project-tag">Whisper</span>
         </div>
-        <a href="https://github.com/Julian-Rincon/NEXUS-Public" target="_blank" rel="noopener" class="project-link">View project →</a>
+        <a href="https://github.com/Julian-Rincon/NEXUS-Public" target="_blank" rel="noopener" class="project-link">Public docs (code is private) →</a>
       </div>
 
       <div id="p-victor" class="project-card fade-up">
@@ -1194,6 +1194,15 @@
     <h2 class="section-title fade-up">Where I've studied and what I've accomplished.</h2>
 
     <div class="exp-container fade-up">
+
+      <div class="exp-item">
+        <div class="exp-date">Dec 2026 – present</div>
+        <div>
+          <h3 class="exp-title">Process and AI Intern</h3>
+          <p class="exp-org">Bexa LATAM</p>
+          <p class="exp-desc">I map how each area works and design practical AI and automation improvements with each team.</p>
+        </div>
+      </div>
 
       <div class="exp-item">
         <div class="exp-date">2022 — present</div>
@@ -1422,6 +1431,7 @@
         : days === 1 ? 'shipped something yesterday'
         : `shipped something ${days}d ago`;
       textEl.textContent = label + ' · github.com/Julian-Rincon';
+      el.hidden = false;
       el.classList.add('ready');
     }
 
