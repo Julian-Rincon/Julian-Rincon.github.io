@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.916
+2.5 million events, and 97,228
+
+00:00:03.916 --> 00:00:06.751
+anomalies detected automatically.
+
+00:00:07.131 --> 00:00:10.446
+It's ShopStream, a pipeline I built on AWS.
+
+00:00:11.646 --> 00:00:15.905
+Events arrive in S3, partitioned by date.
+
+00:00:16.285 --> 00:00:19.572
+Every new file triggers a Lambda
+
+00:00:19.572 --> 00:00:22.237
+that validates it and quarantines the broken ones.
+
+00:00:22.617 --> 00:00:25.962
+EMR runs PySpark to clean, deduplicate
+
+00:00:25.962 --> 00:00:27.873
+and compute the metrics.
+
+00:00:28.253 --> 00:00:31.533
+Glue loads them into a PostgreSQL warehouse.
+
+00:00:31.913 --> 00:00:34.087
+And a Flask API serves them.
+
+00:00:35.287 --> 00:00:38.402
+The Glue job checks the schema and
+
+00:00:38.402 --> 00:00:41.365
+the data quality before writing.
+
+00:00:42.565 --> 00:00:45.719
+Anomalies start with a z-score of
+
+00:00:45.719 --> 00:00:48.565
+time on page, per page type.
+
+00:00:48.945 --> 00:00:52.169
+It's cross-checked with the interquartile range,
+
+00:00:52.169 --> 00:00:54.644
+and it's enough for either one to flag it.
+
+00:00:55.844 --> 00:00:59.273
+Two and a half million events processed.
+
+00:00:59.653 --> 00:01:03.825
+Ninety-seven thousand two hundred anomalies detected.
+
+00:01:04.205 --> 00:01:07.094
+And eighty-six percent test coverage
+
+00:01:07.094 --> 00:01:08.611
+on the API.
+
+00:01:09.811 --> 00:01:13.405
+The code is on my GitHub. I'm Julián Rincón.

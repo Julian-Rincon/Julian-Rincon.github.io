@@ -1,0 +1,70 @@
+WEBVTT
+
+00:00.450 --> 00:03.009
+¿Cuándo puede un banco confiar en
+
+00:03.009 --> 00:05.491
+el precio que predice un modelo?
+
+00:05.871 --> 00:08.787
+SAVI decide: aprobar, revisar o rechazar.
+
+00:09.987 --> 00:12.080
+Los datos llegan a S3.
+
+00:12.460 --> 00:16.474
+Una Lambda los valida y enciende un motor en EC2.
+
+00:16.854 --> 00:19.392
+Otra Lambda manda la política de
+
+00:19.392 --> 00:21.455
+decisión a SageMaker Spot.
+
+00:21.835 --> 00:24.464
+Una corrida completa cuesta menos
+
+00:24.464 --> 00:26.615
+de cinco centavos de dólar.
+
+00:27.815 --> 00:30.592
+Puedes probarlo en vivo y preguntar
+
+00:30.592 --> 00:32.735
+por una parcela en español.
+
+00:33.115 --> 00:35.689
+Cada cifra sale de una consulta a
+
+00:35.689 --> 00:37.951
+los datos reales del condado.
+
+00:39.151 --> 00:42.685
+Reconstruí los datos con dos mil novecientas
+
+00:42.685 --> 00:44.451
+treinta ventas reales.
+
+00:44.831 --> 00:48.706
+El modelo de valoración logra un R²
+
+00:48.706 --> 00:52.027
+de 0.92 en validación cruzada.
+
+00:52.407 --> 00:55.964
+Y ciento noventa y siete pruebas automáticas.
+
+00:57.164 --> 01:00.214
+En la prueba final ninguna regla supera
+
+01:00.214 --> 01:03.968
+significativamente a la iteración de valor, y el
+
+01:03.968 --> 01:05.220
+informe lo dice.
+
+01:06.420 --> 01:08.787
+El demo y el código están en mi
+
+01:08.787 --> 01:10.773
+GitHub. Soy Julián Rincón.

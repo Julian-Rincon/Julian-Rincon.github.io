@@ -1,0 +1,64 @@
+WEBVTT
+
+00:00:00.450 --> 00:00:03.644
+A rival pulls up beside me, and my race engineer
+
+00:00:03.644 --> 00:00:06.614
+warns me before I even ask.
+
+00:00:06.994 --> 00:00:09.393
+It's called Victor, it speaks Spanish,
+
+00:00:09.393 --> 00:00:11.250
+and it runs natively on Linux.
+
+00:00:12.450 --> 00:00:15.099
+The game publishes its telemetry in
+
+00:00:15.099 --> 00:00:17.507
+Windows shared memory.
+
+00:00:17.887 --> 00:00:21.949
+A small C reader runs inside the same Proton prefix
+
+00:00:21.949 --> 00:00:25.399
+and dumps it ten times per second.
+
+00:00:25.779 --> 00:00:28.633
+A Linux service turns it into
+
+00:00:28.633 --> 00:00:31.250
+alerts, strategy and answers.
+
+00:00:31.630 --> 00:00:34.356
+And a local voice says them out loud.
+
+00:00:35.556 --> 00:00:40.794
+The spotter calls out cars beside me in ~200–300
+
+00:00:40.794 --> 00:00:44.429
+ms, with no language model at all.
+
+00:00:44.809 --> 00:00:48.543
+And I can ask it anything about the race,
+
+00:00:48.543 --> 00:00:51.032
+starting with the word Victor.
+
+00:00:52.232 --> 00:00:55.324
+If a cloud provider fails, it jumps
+
+00:00:55.324 --> 00:00:57.623
+to the next one automatically.
+
+00:00:58.003 --> 00:01:02.269
+With no internet, it still answers from its own telemetry.
+
+00:01:02.649 --> 00:01:05.668
+And two hundred nineteen tests run
+
+00:01:05.668 --> 00:01:08.370
+in CI on two Python versions.
+
+00:01:09.570 --> 00:01:13.157
+The code is on my GitHub. I'm Julián Rincón.
