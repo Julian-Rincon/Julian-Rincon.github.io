@@ -1488,16 +1488,19 @@
     ];
 
     function go(hash) { document.querySelector(hash).scrollIntoView({ behavior: 'smooth' }); }
-    function open(url) { window.open(url, '_blank'); }
+    function open(url) { window.open(url, '_blank', 'noopener,noreferrer'); }
 
     let activeIndex = 0;
 
     function renderList(query) {
       const q = (query || '').toLowerCase().trim();
       const filtered = items.filter(it => it.label.toLowerCase().includes(q) || it.tag.toLowerCase().includes(q));
-      list.innerHTML = '';
+      list.replaceChildren();
       if (!filtered.length) {
-        list.innerHTML = '<div class="cmdk-empty">No matches.</div>';
+        const empty = document.createElement('div');
+        empty.className = 'cmdk-empty';
+        empty.textContent = 'No matches.';
+        list.appendChild(empty);
         return;
       }
       activeIndex = Math.min(activeIndex, filtered.length - 1);
@@ -1505,7 +1508,13 @@
         const row = document.createElement('div');
         row.className = 'cmdk-item' + (i === activeIndex ? ' active' : '');
         row.setAttribute('role', 'option');
-        row.innerHTML = `<span class="cmdk-label">${it.label}</span><span class="cmdk-tag">${it.tag}</span>`;
+        const labelEl = document.createElement('span');
+        labelEl.className = 'cmdk-label';
+        labelEl.textContent = it.label;
+        const tagEl = document.createElement('span');
+        tagEl.className = 'cmdk-tag';
+        tagEl.textContent = it.tag;
+        row.append(labelEl, tagEl);
         row.addEventListener('mouseenter', () => { activeIndex = i; renderList(input.value); });
         row.addEventListener('click', () => { it.run(); closePalette(); });
         list.appendChild(row);
