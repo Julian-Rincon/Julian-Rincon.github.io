@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <!-- CSP: si cambias el <script> del final, recalcula su sha256 (script-src) o el script dejará de correr. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-ey4sBkKM0WoJISkivY+2kT0PKlEBt77Zj6S9a6Ar6A4='; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests"/>
+  <meta name="referrer" content="strict-origin-when-cross-origin"/>
   <title>Julian Rincón — CS & AI Portfolio</title>
   <meta name="description" content="Julian Rincón — Process and AI Intern at Bexa LATAM and final-semester CS &amp; AI student in Bogotá building ML systems, data pipelines on AWS and AI agent tooling."/>
   <meta name="author" content="Julian Rincón"/>
